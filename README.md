@@ -1,7 +1,7 @@
 ## Hi there 👋
- https://www.linkedin.com/feed/foryou/
+https://www.linkedin.com/in/sarthak0808/
 
-https://discord.com/channels/@me
+hipee27
  
 **NotSrthak/NotSrthak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
